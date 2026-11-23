@@ -254,5 +254,13 @@
   "daniyalnahk@gmail.com|daily|2026-11-22|2026-11-22": {
     "sent_at": "2026-11-22T10:00:42.811419+00:00",
     "message_id": "<trendscan-cb25f6e917a541e86ea924f774c6@trendscan.local>"
+  },
+  "daniyalnahk@gmail.com|daily|2026-11-23|2026-11-23": {
+    "sent_at": "2026-11-23T11:01:29.029338+00:00",
+    "message_id": "<trendscan-fe8284b0a502eabaf3abe603bef6@trendscan.local>"
+  },
+  "daniyalnahk@gmail.com|weekly|2026-11-16|2026-11-22": {
+    "sent_at": "2026-11-23T11:01:31.055827+00:00",
+    "message_id": "<trendscan-2c633edb6a7d117b90781e58695b@trendscan.local>"
   }
 }
