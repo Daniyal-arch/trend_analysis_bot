@@ -230,7 +230,7 @@ escaped before it enters ReportLab markup. Every report includes:
 
 ```mermaid
 flowchart TB
-    KEY["key = recipient | period | start | end"] --> SEEN{"key in<br/>delivery.json?"}
+    KEY["key = recipient + period + start date + end date"] --> SEEN{"key in<br/>delivery.json?"}
     SEEN -->|yes, no --force| SKIP["skip: already delivered"]
     SEEN -->|no| CHECK["both PDFs exist?<br/>SMTP settings present?"]
     CHECK -->|no| FAIL["raise: the job fails visibly"]
