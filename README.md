@@ -9,6 +9,8 @@ Each digest produces **two PDFs**:
 
 The daily GitHub Action starts at **07:17 Asia/Karachi** (02:17 UTC; GitHub may delay it). Mondays also generate the **previous seven completed days**; the first of each month also generates the **previous calendar month**. Each due digest is a separate email with exactly two PDF attachments to **daniyalnahk@gmail.com**. If daily, weekly and monthly coincide, that means three emails and six PDFs.
 
+How the pipeline is built (collection, storage, scoring, delivery, CI and trade-offs): [ARCHITECTURE.md](ARCHITECTURE.md).
+
 ## Setup
 
 ```powershell
